@@ -1,8 +1,9 @@
 # ITIL 4 Foundation Study Guide
 
-Prepared for Keoni by Taro, 2026-12-27.
-Grounded in the ITIL 4 Foundation syllabus (PeopleCert), AXELOS sample papers,
-and Dion Training practice exam patterns. ITIL 4 only -- no V5 content.
+Prepared for Keoni by Taro, 2026-12-27. Updated 2026-12-27 per Nova source check.
+Grounded in the ITIL 4 Foundation syllabus v4.2 (PeopleCert), AXELOS workbook,
+AXELOS sample papers, and Dion Training practice exam patterns. ITIL 4 only --
+no V5 content.
 
 ---
 
@@ -46,17 +47,18 @@ The exam also gives practice purpose statements and asks you to identify the
 practice (fill-in-the-blank, reversed). Negative questions appear here too:
 "which should incident management NOT include?"
 
-Practice-to-value-chain mapping questions are tested in every Dion exam:
-"How does SLM contribute to the Plan activity?" You must know the specific
-contribution, not a generic answer.
+**Note on practice-to-value-chain mapping:** Dion practice exams
+[unverified frequency] test questions like "How does SLM contribute to the Plan
+activity?" However, the official PeopleCert syllabus (7.1) does NOT include
+how practices contribute to value chain activities. These mappings are useful
+Dion-exam preparation but are lower priority than syllabus-tested material.
 
 ### (b) Definitions and lists to memorize
 
 **Continual improvement (practice) -- purpose:**
-Align the organization's practices and services with changing business needs
-through the ongoing identification and improvement of services, service
-components, practices, or any element involved in the efficient and effective
-management of products and services.
+To align the organization's practices and services with changing business
+needs through the ongoing improvement of products, services, and practices, or
+any element involved in the management of products and services.
 
 **The continual improvement model -- seven steps (exact sequence):**
 1. What is the vision?
@@ -70,7 +72,9 @@ management of products and services.
 Key facts:
 - Improvement is EVERYONE's responsibility, not a dedicated team alone
 - Pick a few key methods that suit the organization -- do not adopt all at once
-- Step 2 is the most-skipped step; without a baseline, step 6 is unanswerable
+- Step 2 is commonly skipped [unverified -- frequently cited in training
+  material but not confirmed in AXELOS sample papers as "most-skipped"];
+  without a baseline, step 6 is unanswerable
 
 **Change enablement -- purpose:**
 To maximize the number of successful service and product changes by ensuring
@@ -115,14 +119,15 @@ To reduce the likelihood and impact of incidents by identifying actual and
 potential causes of incidents, and managing workarounds and known errors.
 
 Problem: a cause, or potential cause, of one or more incidents.
-Known error: a problem that has been analyzed but not yet resolved.
+Known error: a problem that has been analyzed but has not been resolved.
 
 Three phases:
 1. Problem identification -- trend analysis, detecting duplicates, analyzing
    linked incidents
-2. Problem control -- analyzing the problem, understanding root cause
-3. Error control -- managing known errors, documenting workarounds, potentially
-   raising a change request if justified by cost/risk/benefit
+2. Problem control -- analyzing the problem, understanding root cause,
+   documenting workarounds to reduce the impact of incidents
+3. Error control -- managing known errors, potentially raising a change request
+   if a permanent resolution is justified by cost/risk/benefit
 
 Key facts:
 - Not every problem needs root cause analysis -- prioritize by risk
@@ -146,10 +151,13 @@ Key facts:
 - Policies govern what can be requested and by whom
 
 **Service desk -- purpose:**
-To capture demand for incident resolution and service requests. It is the
-single point of contact between the service provider and all of its users.
+To capture demand for incident resolution and service requests. It should also
+be the entry point and single point of contact for the service provider with
+all of its users.
 
-Four service desk models:
+Four service desk models (Dion-only; these models are tested in Dion practice
+exams but are NOT described in the AXELOS Foundation workbook -- lower priority
+than syllabus-confirmed material):
 - LOCAL: co-located with users
 - CENTRALIZED: fewer locations, serving many users
 - VIRTUAL: distributed staff, technology makes them appear as one desk
@@ -177,7 +185,9 @@ instead of business outcomes.
 
 SLAs must measure from the CUSTOMER's perspective, not the provider's.
 
-**SLM contributions to each value chain activity:**
+**SLM contributions to each value chain activity** (Dion exams test this; the
+official PeopleCert syllabus excludes practice-to-value-chain mapping -- treat
+as lower-priority Dion preparation):
 
 | Value chain activity | SLM contribution                                           |
 |----------------------|------------------------------------------------------------|
@@ -188,7 +198,8 @@ SLAs must measure from the CUSTOMER's perspective, not the provider's.
 | Deliver & support    | Communicates targets to ops; collects interaction feedback  |
 | Improve              | Uses feedback to drive service improvement                 |
 
-**Service request management contributions to value chain activities:**
+**Service request management contributions to value chain activities** (same
+caveat -- Dion-tested, not in the official PeopleCert syllabus):
 
 | Value chain activity | SRM contribution                                           |
 |----------------------|------------------------------------------------------------|
@@ -198,7 +209,8 @@ SLAs must measure from the CUSTOMER's perspective, not the provider's.
 | Deliver & support    | Keeps users productive when they need assistance           |
 | Improve              | Provides trend, quality, and feedback data                 |
 
-Note: SRM does NOT contribute to the Plan activity. That is a testable gap.
+Note: SRM does NOT contribute to the Plan activity. That is a testable gap
+on Dion exams.
 
 ### (c) How this connects to your work
 
@@ -242,9 +254,9 @@ logging, managing, and restoring.
 **Anyone can report an incident.** Not just end users. Not just the service desk.
 Users, technical staff, and monitoring tools can all report.
 
-**"Outsourced" is NOT a service desk model.** The four models are local,
-centralized, virtual, follow-the-sun. Outsourced describes who runs the desk,
-not how it is structured.
+**"Outsourced" is NOT a service desk model.** The four models (per Dion; see
+note above) are local, centralized, virtual, follow-the-sun. Outsourced
+describes who runs the desk, not how it is structured.
 
 **Competitor benchmarks are NOT a valid SLA data source.** The three valid
 sources are customer feedback, business metrics, operational metrics.
@@ -277,6 +289,7 @@ restoration. (C) Workarounds do not close problems. (D) Problems are not
 reclassified as incidents.
 
 **Q3.** How does SLM contribute to the Obtain/build value chain activity?
+(Note: this mapping is Dion-tested, not in the official syllabus.)
 (A) Collects customer feedback
 (B) Provides performance objectives for components and services
 (C) Communicates targets to operations teams
@@ -348,7 +361,7 @@ known error.
    them, is available when and where it is needed.
 
 8. **Deployment management:** Move new or changed hardware, software,
-   documentation, or any other component to live environments.
+   documentation, processes, or any other component to live environments.
 
 (The other 7 of the 15 are covered in Section 1 above.)
 
@@ -366,7 +379,7 @@ known error.
 - **Incident:** An unplanned interruption to a service, or a reduction in the
   quality of a service.
 - **Problem:** A cause, or potential cause, of one or more incidents.
-- **Known error:** A problem that has been analyzed and has not been resolved.
+- **Known error:** A problem that has been analyzed but has not been resolved.
 
 ### (c) How this connects to your work
 
@@ -486,9 +499,11 @@ management structure. They should **never** be discarded.
    exceptions as exceptions.
 
 7. **Optimize and automate.** The ORDER matters: optimize first, then automate.
-   Three-step sequence: (1) understand what can be improved, (2) eliminate
-   unnecessary steps, (3) automate what remains. Automating an unoptimized
-   process makes the waste run faster.
+   The AXELOS workbook describes six steps for applying this principle:
+   (1) agree the context, (2) assess the current state, (3) agree the future
+   state with a focus on simplification, (4) ensure stakeholder engagement and
+   commitment, (5) execute improvements iteratively, (6) continually monitor
+   the impact. Automating an unoptimized process makes the waste run faster.
 
    Optimization: improving efficiency by removing waste.
    Automation: using technology with minimal human involvement.
@@ -566,7 +581,9 @@ blockers in real time. Which principle?
 (C) Automate everything possible, then optimize for cost
 (D) Optimize only; skip automation entirely
 
-**Answer: B.** Three steps: understand, simplify/optimize, then automate.
+**Answer: B.** The AXELOS workbook lists six steps: agree context, assess
+current state, agree future state (simplify), engage stakeholders, execute
+iteratively, monitor impact. The core rule: optimize BEFORE automating.
 
 **Q5.** Which statement about guiding principles is correct?
 (A) They are mandatory rules
@@ -585,7 +602,8 @@ blockers in real time. Which principle?
 Definition matching. "How does ITIL 4 define value?" "Which role authorizes
 budget?" "What is the difference between an output and an outcome?" Fill-in-
 the-blank and "which BEST describes" formats. Also tests the
-customer/user/sponsor trio -- Dion hits this in 4 of 6 exams.
+customer/user/sponsor trio -- Dion hits this [unverified frequency] in multiple
+exams.
 
 ### (b) Definitions to memorize
 
@@ -619,7 +637,7 @@ the outcomes of service consumption.
 One person can hold all three roles, or they can be separate.
 
 **Service management:** A set of specialized organizational capabilities for
-enabling value to customers in the form of services.
+enabling value for customers in the form of services.
 
 **Organization:** A person or group of people that has its own functions with
 responsibilities, authorities, and relationships to achieve its objectives.
@@ -960,9 +978,14 @@ component.
 
 ## Practice-to-Value-Chain Mapping Quick Reference
 
-This is tested in EVERY Dion exam. Memorize the SLM and SRM tables from
-Section 1. For the other five in-detail practices, here is a simplified
-mapping showing the PRIMARY value chain activities each contributes to:
+**Important:** Dion practice exams test practice-to-value-chain mapping, but the
+official PeopleCert syllabus (7.1) excludes it. Treat this section as Dion-exam
+preparation, not core syllabus material. Prioritize the syllabus-confirmed
+content in Sections 1-7 above first.
+
+For the SLM and SRM detailed tables, see Section 1. For the other five
+in-detail practices, here is a simplified mapping showing the PRIMARY value
+chain activities each contributes to:
 
 | Practice                 | Primary value chain activities                   |
 |--------------------------|--------------------------------------------------|
@@ -998,8 +1021,8 @@ momentum
 **3 Change Types:** Standard (pre-authorized) / Normal (assessed, authorized) /
 Emergency (expedited). NOT "routine."
 
-**4 Service Desk Models:** Local / Centralized / Virtual / Follow-the-sun.
-NOT "outsourced."
+**4 Service Desk Models (Dion-only; not in AXELOS workbook):** Local /
+Centralized / Virtual / Follow-the-sun. NOT "outsourced."
 
 **3 SLA Data Sources:** Customer feedback / Business metrics / Operational
 metrics. NOT competitor benchmarks.
@@ -1049,8 +1072,10 @@ the most time because it is 42.5% of the exam.
 - Read the incident management section: 30 min
 - Read the problem management section: 30 min
 - Work through all Section 1 self-check questions: 20 min
-- Flashcard drill: incident vs problem vs known error vs event vs request
-  sorting. Write 10 scenarios and sort them: 60 min
+- Write-and-sort exercise from memory: write 10 short scenarios from scratch,
+  then sort each into the correct bucket (incident / problem / known error /
+  event / service request). Check your answers against the definitions in this
+  guide: 60 min
 - Review the continual improvement model 7 steps -- write them from memory
   three times: 20 min
 
@@ -1059,18 +1084,21 @@ the most time because it is 42.5% of the exam.
 - Read the service desk section: 30 min
 - Read the service level management section: 30 min
 - Read Section 2 (15 Practices purpose + key terms): 30 min
-- Memorize the SLM-to-value-chain table (write it from memory): 30 min
-- Memorize the SRM-to-value-chain table (write it from memory): 30 min
+- Review the SLM and SRM value-chain tables (Dion-only material; skim and
+  recognize patterns rather than deep memorization): 20 min
 - Do Section 2 self-check questions: 20 min
-- Review wrong answers from days 1-3: 20 min
+- Review wrong answers from days 1-3: 30 min
+- Re-read any section where you missed a self-check question: 30 min
 
 **Day 4 -- Targeted Review and Practice (4 hrs)**
 - Review the full cheat sheet -- write it from memory: 30 min
 - Run all 35 self-check questions in this guide as a timed set (35 min): 35 min
 - Review every wrong answer: 25 min
-- Run your in-app practice quiz (all 89 questions): 90 min
-- Review wrong answers and cross-reference against this guide: 30 min
+- Re-read the Day 1-3 self-check blocks and the cheat sheet, focusing on any
+  items you still hesitate on: 90 min
 - Identify your 3 weakest topics and re-read those sections: 30 min
+- Write the 7 continual improvement steps and 7 guiding principles from memory
+  one more time: 10 min
 
 **Day 5 -- Dion Exam 1 as Timed Baseline (4 hrs)**
 - Write the cheat sheet from memory one more time: 15 min
@@ -1103,15 +1131,14 @@ question. When you find a topic you are shaky on, search this guide for that
 topic and re-read the section.
 
 Group your wrong answers by module. If 3 of your 5 misses are in the 7
-Practices section, that is where your study time goes next. If you are missing
-value-chain-mapping questions, drill the two tables in Section 1 until you can
-write them cold.
+Practices section, that is where your study time goes next.
 
 ---
 
 ## The 75% Rule: Go/No-Go for Booking
 
-**If you score 75% or higher on two consecutive Dion exams, book the real exam.**
+**This is our heuristic, not an official PeopleCert figure.** If you score 75%
+or higher on two consecutive Dion exams, book the real exam.
 
 The pass mark is 65% (26/40). The 75% threshold gives you a 10-point cushion
 for exam-day nerves, unfamiliar wording, and the fact that PeopleCert's
@@ -1126,10 +1153,10 @@ If you are below 65%, you are not ready. That is fine -- it means the study
 plan needs more days, not that you cannot do it. Focus on the modules where
 you are losing the most points.
 
-**Remember:** The Take2 re-sit can ONLY be purchased BEFORE your first attempt
-(or through PeopleCert Plus at $133/yr). After a fail without Take2, a new
-$690 voucher is required. Buy PeopleCert Plus before your first attempt -- it
-includes Take2 free and is strictly cheaper than buying Take2 separately.
+**Remember:** The Take2 re-sit can ONLY be purchased BEFORE your first attempt.
+PeopleCert Plus ($133/yr) includes Take2. After a fail without Take2, a new
+voucher is required [unverified -- the $690 price is widely cited but has not
+been confirmed on peoplecert.org by our team].
 
 ---
 

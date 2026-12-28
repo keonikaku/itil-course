@@ -54,3 +54,8 @@ test('all 35 self-check questions show four options and an answer', () => {
 test('source text is escaped', () => {
   assert.ok(!md.render('<img src=x onerror=alert(1)>').includes('<img'));
 });
+
+test('authoring markers are stripped and all 7 work-connection parts are present', () => {
+  assert.ok(!/<!--|-->/.test(src), 'remove <!-- ... --> marker lines from data/study-guide.txt');
+  assert.strictEqual(src.match(/^### \(c\) How this connects to your work$/gm).length, 7);
+});
