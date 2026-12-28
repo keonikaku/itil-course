@@ -11,44 +11,13 @@
   },
   "modules": [
     {
-      "id": "concepts",
-      "name": "Key Concepts of Service Management",
-      "short": "Key Concepts",
-      "weight": 5,
-      "color": "#4fd1ff",
-      "blurb": "Value, outcomes, costs, risks, utility and warranty — the vocabulary everything else is built on."
-    },
-    {
-      "id": "principles",
-      "name": "The ITIL Guiding Principles",
-      "short": "Guiding Principles",
-      "weight": 6,
-      "color": "#7c9cff",
-      "blurb": "Seven principles. Heavily tested, and the questions are applied, not definitional."
-    },
-    {
-      "id": "dimensions",
-      "name": "The Four Dimensions",
-      "short": "Four Dimensions",
-      "weight": 2,
-      "color": "#fbbf24",
-      "blurb": "Organizations and people, information and technology, partners and suppliers, value streams and processes."
-    },
-    {
-      "id": "svs",
-      "name": "The Service Value System",
-      "short": "SVS",
-      "weight": 1,
-      "color": "#f472b6",
-      "blurb": "How the components fit together, and what governance and continual improvement do inside it."
-    },
-    {
-      "id": "valuechain",
-      "name": "The Service Value Chain",
-      "short": "Value Chain",
-      "weight": 2,
-      "color": "#a78bfa",
-      "blurb": "Six activities: plan, improve, engage, design and transition, obtain/build, deliver and support."
+      "id": "practices7",
+      "name": "7 Practices — In Detail",
+      "short": "7 In Detail",
+      "weight": 17,
+      "color": "#fb923c",
+      "blurb": "The heaviest section by far. Change enablement, incident, problem, service request, service desk, SLM, continual improvement.",
+      "heading": "SECTION 1:"
     },
     {
       "id": "practices15",
@@ -56,15 +25,96 @@
       "short": "15 Practices",
       "weight": 7,
       "color": "#34d399",
-      "blurb": "Recall level only. Includes release management and deployment management — your lane."
+      "blurb": "Recall level only. Includes release management and deployment management — your lane.",
+      "heading": "SECTION 2:"
     },
     {
-      "id": "practices7",
-      "name": "7 Practices — In Detail",
-      "short": "7 In Detail",
-      "weight": 17,
-      "color": "#fb923c",
-      "blurb": "The heaviest section by far. Change enablement, incident, problem, service request, service desk, SLM, continual improvement."
+      "id": "principles",
+      "name": "The ITIL Guiding Principles",
+      "short": "Guiding Principles",
+      "weight": 6,
+      "color": "#7c9cff",
+      "blurb": "Seven principles. Heavily tested, and the questions are applied, not definitional.",
+      "heading": "SECTION 3:"
+    },
+    {
+      "id": "concepts",
+      "name": "Key Concepts of Service Management",
+      "short": "Key Concepts",
+      "weight": 5,
+      "color": "#4fd1ff",
+      "blurb": "Value, outcomes, costs, risks, utility and warranty — the vocabulary everything else is built on.",
+      "heading": "SECTION 4:"
+    },
+    {
+      "id": "valuechain",
+      "name": "The Service Value Chain",
+      "short": "Value Chain",
+      "weight": 2,
+      "color": "#a78bfa",
+      "blurb": "Six activities: plan, improve, engage, design and transition, obtain/build, deliver and support.",
+      "heading": "SECTION 5:"
+    },
+    {
+      "id": "dimensions",
+      "name": "The Four Dimensions",
+      "short": "Four Dimensions",
+      "weight": 2,
+      "color": "#fbbf24",
+      "blurb": "Organizations and people, information and technology, partners and suppliers, value streams and processes.",
+      "heading": "SECTION 6:"
+    },
+    {
+      "id": "svs",
+      "name": "The Service Value System",
+      "short": "SVS",
+      "weight": 1,
+      "color": "#f472b6",
+      "blurb": "How the components fit together, and what governance and continual improvement do inside it.",
+      "heading": "SECTION 7:"
+    }
+  ],
+  "references": [
+    {
+      "id": "cheatsheet",
+      "name": "One-page cheat sheet",
+      "short": "Cheat sheet",
+      "color": "#4fd1ff",
+      "blurb": "Every named list and look-alike pair to memorize before the exam.",
+      "heading": "One-Page Cheat Sheet"
+    },
+    {
+      "id": "mapping",
+      "name": "Practice-to-value-chain mapping",
+      "short": "Mapping table",
+      "color": "#a78bfa",
+      "blurb": "Which value chain activities each of the seven in-detail practices contributes to.",
+      "heading": "Practice-to-Value-Chain Mapping"
+    },
+    {
+      "id": "schedule",
+      "name": "7-day study schedule",
+      "short": "7-day plan",
+      "color": "#34d399",
+      "blurb": "About 4 hours a day, weighted to the exam blueprint.",
+      "heading": "7-Day Study Schedule"
+    },
+    {
+      "id": "rule75",
+      "name": "The 75% rule",
+      "short": "75% rule",
+      "color": "#fbbf24",
+      "blurb": "Go/no-go: when your practice scores say to book the real exam.",
+      "heading": "The 75% Rule"
+    },
+    {
+      "id": "snapshot",
+      "name": "Exam snapshot",
+      "short": "Exam snapshot",
+      "color": "#7c9cff",
+      "blurb": "Format, question types, and the full blueprint by module.",
+      "heading": "Exam snapshot",
+      "intro": true
     }
   ]
 }

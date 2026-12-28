@@ -1,0 +1,1164 @@
+# ITIL 4 Foundation Study Guide
+
+Prepared for Keoni by Taro, 2026-12-27. Updated 2026-12-27 per Nova source check.
+Grounded in the ITIL 4 Foundation syllabus v4.2 (PeopleCert), AXELOS workbook,
+AXELOS sample papers, and Dion Training practice exam patterns. ITIL 4 only --
+no V5 content.
+
+---
+
+## Exam snapshot
+
+- 40 questions, 60 minutes, closed book
+- Pass mark: 26/40 (65%)
+- Bloom's levels 1 (recall) and 2 (comprehension) only
+- Question types: standard MCQ, negative ("which is NOT"), missing word
+  (fill in the blank), and list (pick 2 from 4)
+- No prerequisites, no mandatory training
+
+Blueprint by module (questions out of 40):
+
+| Module                              | Questions |
+|-------------------------------------|-----------|
+| 7 Practices in Detail               | 17        |
+| 15 Practices -- Purpose + Key Terms | 7         |
+| Guiding Principles                  | 6         |
+| Key Concepts of Service Management  | 5         |
+| Service Value Chain                 | 2         |
+| Four Dimensions                     | 2         |
+| Service Value System                | 1         |
+
+The 7 Practices section alone is 42.5% of the exam. That is where this
+guide starts.
+
+---
+
+## SECTION 1: The Seven Practices in Detail (17 of 40 questions)
+
+The seven: continual improvement, change enablement, incident management,
+problem management, service request management, service desk, service level
+management.
+
+### (a) What the exam asks
+
+Scenario-based comprehension. You read a situation and decide: which practice
+owns this? What should happen next? What is the correct state of this record?
+The exam also gives practice purpose statements and asks you to identify the
+practice (fill-in-the-blank, reversed). Negative questions appear here too:
+"which should incident management NOT include?"
+
+**Note on practice-to-value-chain mapping:** Dion practice exams
+[unverified frequency] test questions like "How does SLM contribute to the Plan
+activity?" However, the official PeopleCert syllabus (7.1) does NOT include
+how practices contribute to value chain activities. These mappings are useful
+Dion-exam preparation but are lower priority than syllabus-tested material.
+
+### (b) Definitions and lists to memorize
+
+**Continual improvement (practice) -- purpose:**
+To align the organization's practices and services with changing business
+needs through the ongoing improvement of products, services, and practices, or
+any element involved in the management of products and services.
+
+**The continual improvement model -- seven steps (exact sequence):**
+1. What is the vision?
+2. Where are we now?
+3. Where do we want to be?
+4. How do we get there?
+5. Take action
+6. Did we get there?
+7. How do we keep the momentum going?
+
+Key facts:
+- Improvement is EVERYONE's responsibility, not a dedicated team alone
+- Pick a few key methods that suit the organization -- do not adopt all at once
+- Step 2 is commonly skipped [unverified -- frequently cited in training
+  material but not confirmed in AXELOS sample papers as "most-skipped"];
+  without a baseline, step 6 is unanswerable
+
+**Change enablement -- purpose:**
+To maximize the number of successful service and product changes by ensuring
+that risks have been properly assessed, authorizing changes to proceed, and
+managing the change schedule.
+
+Three change types:
+- STANDARD: low risk, pre-authorized, well understood, fully documented. No
+  per-instance approval -- authorized once when the procedure was created.
+- NORMAL: scheduled, risk-assessed, authorized by a change authority before
+  implementation. May go to a CAB.
+- EMERGENCY: must be implemented as soon as possible (outage, security patch).
+  Expedited authority (e.g., ECAB). Documentation may follow the fix. Still
+  receives assessment -- same rigor as normal, just faster.
+
+Change authority: the person or group that authorizes a specific type of change.
+A single change authority for everything is explicitly wrong. Standard changes
+need no per-instance authority; the procedure IS the authorization.
+
+Change schedule: used BEFORE deployment for planning and conflict avoidance.
+Used AFTER deployment to inform incident management, problem management, and
+improvement planning.
+
+**Incident management -- purpose:**
+To minimize the negative impact of incidents by restoring normal service
+operation as quickly as possible.
+
+Incident: an unplanned interruption to a service, or a reduction in the quality
+of a service.
+
+Key facts:
+- Root cause is NOT the goal -- that is problem management
+- An incident closes when service is restored, even via workaround
+- Anyone can report an incident: users, technical staff, monitoring tools
+- Prioritized by business impact (agreed classification)
+- Major incidents may require a temporary team
+- Incident management should NOT include detailed procedures for diagnosing
+  incidents -- those belong in knowledge articles or specialist teams
+
+**Problem management -- purpose:**
+To reduce the likelihood and impact of incidents by identifying actual and
+potential causes of incidents, and managing workarounds and known errors.
+
+Problem: a cause, or potential cause, of one or more incidents.
+Known error: a problem that has been analyzed but has not been resolved.
+
+Three phases:
+1. Problem identification -- trend analysis, detecting duplicates, analyzing
+   linked incidents
+2. Problem control -- analyzing the problem, understanding root cause,
+   documenting workarounds to reduce the impact of incidents
+3. Error control -- managing known errors, potentially raising a change request
+   if a permanent resolution is justified by cost/risk/benefit
+
+Key facts:
+- Not every problem needs root cause analysis -- prioritize by risk
+- A workaround does NOT close the problem; the problem stays open as a
+  known error
+- Error control may result in a change request, but only when justified
+- Problem identification activities: trend analysis of incident records,
+  detecting duplicate/recurring issues, analyzing information from other
+  practices. Logging individual incidents is NOT a problem identification
+  activity -- that is incident management.
+
+**Service request management -- purpose:**
+To support the agreed quality of a service by handling all pre-defined,
+user-initiated service requests in an effective and user-friendly manner.
+
+Key facts:
+- Pre-defined and pre-authorized -- nothing is broken
+- Should be standardized and automated wherever possible
+- Usually fulfilled as standard changes
+- Clear expectations for fulfillment times must be set
+- Policies govern what can be requested and by whom
+
+**Service desk -- purpose:**
+To capture demand for incident resolution and service requests. It should also
+be the entry point and single point of contact for the service provider with
+all of its users.
+
+Four service desk models (Dion-only; these models are tested in Dion practice
+exams but are NOT described in the AXELOS Foundation workbook -- lower priority
+than syllabus-confirmed material):
+- LOCAL: co-located with users
+- CENTRALIZED: fewer locations, serving many users
+- VIRTUAL: distributed staff, technology makes them appear as one desk
+- FOLLOW-THE-SUN: desks in multiple time zones, 24-hour coverage
+
+Key facts:
+- Entry point, not necessarily the team that resolves the issue
+- Needs practical understanding of the organization and business processes
+- Escalation to specialist teams is normal, not a failure
+- "Outsourced" is NOT a service desk model -- it is a sourcing strategy
+
+**Service level management -- purpose:**
+To set clear business-based targets for service performance, so that the
+delivery of services can be properly assessed, monitored, and managed against
+these targets.
+
+Three valid SLA data sources:
+1. Customer feedback (surveys, meetings, qualitative input)
+2. Business-related metrics (tied to outcomes)
+3. Operational metrics (system performance data)
+
+The watermelon effect: all technical metrics are green on the outside, but the
+user experience is red on the inside. Caused by SLAs built on component metrics
+instead of business outcomes.
+
+SLAs must measure from the CUSTOMER's perspective, not the provider's.
+
+**SLM contributions to each value chain activity** (Dion exams test this; the
+official PeopleCert syllabus excludes practice-to-value-chain mapping -- treat
+as lower-priority Dion preparation):
+
+| Value chain activity | SLM contribution                                           |
+|----------------------|------------------------------------------------------------|
+| Plan                 | Provides actual service performance data and trends        |
+| Engage               | Collects and processes customer and user feedback          |
+| Design & transition  | Feeds customer feedback into new or changed services       |
+| Obtain/build         | Provides performance objectives for components/services    |
+| Deliver & support    | Communicates targets to ops; collects interaction feedback  |
+| Improve              | Uses feedback to drive service improvement                 |
+
+**Service request management contributions to value chain activities** (same
+caveat -- Dion-tested, not in the official PeopleCert syllabus):
+
+| Value chain activity | SRM contribution                                           |
+|----------------------|------------------------------------------------------------|
+| Engage               | Collects user requirements, sets expectations, status      |
+| Design & transition  | Initiates standard changes to fulfill requests             |
+| Obtain/build         | Acquires pre-approved service components                   |
+| Deliver & support    | Keeps users productive when they need assistance           |
+| Improve              | Provides trend, quality, and feedback data                 |
+
+Note: SRM does NOT contribute to the Plan activity. That is a testable gap
+on Dion exams.
+
+### (c) How this connects to your work
+
+You ran CABs at Cigna. Standard changes were the routine deployments your teams
+ran through documented procedures hundreds of times. Normal changes went through
+your full intake, risk assessment, and go/no-go cycle. Emergency changes were
+out-of-window pushes with director sign-off. That maps 1:1 to the ITIL types.
+
+Your war room was incident management in action: restore service NOW, then do
+the post-mortem (problem management) next day. The post-mortem was problem
+identification and control. When a vendor patch was needed, the documented
+workaround made it a known error managed under error control.
+
+Your Confluence intake form was service request management: pre-defined,
+standardized, nothing broken, user-initiated.
+
+Your Tableau release health dashboard was continual improvement: baseline
+(step 2), measure improvement (step 6), adjust (step 7).
+
+The service desk was the front door; your team was the specialist team behind
+the escalation. That is exactly how ITIL describes it.
+
+### (d) Traps and look-alike pairs
+
+**Incident vs problem vs known error:**
+- Incident = unplanned interruption; goal is restore fast
+- Problem = cause of incidents; goal is understand and prevent
+- Known error = problem analyzed but not resolved; has a workaround
+- A workaround closes the INCIDENT (service restored) but NOT the problem
+
+**"Routine" is NOT a change type.** The three types are standard, normal, and
+emergency. "Routine" appears as a trap distractor in nearly every practice exam.
+
+**Change enablement MAXIMIZES successful changes.** It does not restrict, block,
+or minimize. Any answer framing it as a gate is wrong.
+
+**Incident management should NOT include detailed diagnosis procedures.**
+Diagnosis details belong in knowledge articles. Incident management focuses on
+logging, managing, and restoring.
+
+**Anyone can report an incident.** Not just end users. Not just the service desk.
+Users, technical staff, and monitoring tools can all report.
+
+**"Outsourced" is NOT a service desk model.** The four models (per Dion; see
+note above) are local, centralized, virtual, follow-the-sun. Outsourced
+describes who runs the desk, not how it is structured.
+
+**Competitor benchmarks are NOT a valid SLA data source.** The three valid
+sources are customer feedback, business metrics, operational metrics.
+
+**Problem logging is NOT a phase of problem management.** It is an activity
+within problem identification. The three phases are problem identification,
+problem control, error control.
+
+### (e) Self-check: 5 questions
+
+**Q1.** A production outage requires an immediate hotfix outside the normal
+window. Authorization is expedited and documentation will be completed after.
+What type of change is this?
+(A) Standard  (B) Normal  (C) Emergency  (D) Routine
+
+**Answer: C.** Emergency changes are expedited for urgent restoration. (A) is
+pre-authorized and low-risk. (B) follows the full scheduling path, which is
+being bypassed. (D) "Routine" is not a change type in ITIL 4.
+
+**Q2.** A workaround is documented for a recurring failure. The vendor patch
+ships next quarter. What is the correct record state?
+(A) Incident stays open until patch ships
+(B) Known error, managed under error control
+(C) Problem is closed because a workaround exists
+(D) Reclassify as an incident and escalate
+
+**Answer: B.** The problem is analyzed (root cause known), workaround exists,
+but not permanently resolved -- that is a known error. (A) Incidents close on
+restoration. (C) Workarounds do not close problems. (D) Problems are not
+reclassified as incidents.
+
+**Q3.** How does SLM contribute to the Obtain/build value chain activity?
+(Note: this mapping is Dion-tested, not in the official syllabus.)
+(A) Collects customer feedback
+(B) Provides performance objectives for components and services
+(C) Communicates targets to operations teams
+(D) Provides actual performance data and trends
+
+**Answer: B.** SLM provides build teams with the targets their components must
+meet. (A) is Engage. (C) is Deliver & support. (D) is Plan.
+
+**Q4.** Which should incident management NOT include?
+(A) Procedures for logging incidents
+(B) Procedures for managing incidents through their lifecycle
+(C) Detailed procedures for diagnosing incidents
+(D) Procedures for prioritizing incidents
+
+**Answer: C.** Detailed diagnosis procedures belong in knowledge articles or
+specialist teams. Incident management covers logging, lifecycle management, and
+prioritization.
+
+**Q5.** An organization wants to adopt continual improvement. What does ITIL
+recommend?
+(A) Adopt all recognized improvement methodologies simultaneously
+(B) Select a few key methods that suit the organization
+(C) Use only the continual improvement model and nothing else
+(D) Wait until a major incident forces improvement
+
+**Answer: B.** Start manageable. (A) creates confusion. (C) is too restrictive.
+(D) is reactive, the opposite of continual improvement.
+
+---
+
+## SECTION 2: 15 Practices -- Purpose and Key Terms (7 of 40 questions)
+
+### (a) What the exam asks
+
+Bloom's level 1 recall. "What is the purpose of [practice]?" -- pick the
+correct statement. Also tested in reverse: the exam gives the purpose statement
+and asks you to name the practice (fill-in-the-blank). Additionally, 7 key term
+definitions are tested here: IT asset, event, CI, change, incident, problem,
+known error.
+
+### (b) Purpose statements and key terms to memorize
+
+**The 8 practices tested at purpose-only level:**
+
+1. **Information security management:** Protect the information needed by the
+   organization to conduct its business. Includes confidentiality, integrity,
+   availability (CIA), plus authentication and non-repudiation.
+
+2. **Relationship management:** Establish and nurture the links between the
+   organization and its stakeholders at strategic and tactical levels.
+
+3. **Supplier management:** Ensure the organization's suppliers and their
+   performance are managed appropriately to support the seamless provision of
+   quality products and services.
+
+4. **IT asset management:** Plan and manage the full lifecycle of all IT assets
+   to maximize value, control costs, manage risks, and support decisions about
+   purchase, reuse, and retirement.
+
+5. **Monitoring and event management:** Systematically observe services and
+   service components, and record and report selected changes of state
+   identified as events.
+
+6. **Release management:** Make new and changed services and features available
+   for use.
+
+7. **Service configuration management:** Ensure accurate and reliable
+   information about the configuration of services, and the CIs that support
+   them, is available when and where it is needed.
+
+8. **Deployment management:** Move new or changed hardware, software,
+   documentation, processes, or any other component to live environments.
+
+(The other 7 of the 15 are covered in Section 1 above.)
+
+**Seven key term definitions:**
+
+- **IT asset:** Any financially valuable component that can contribute to the
+  delivery of an IT product or service.
+- **Event:** Any change of state that has significance for the management of a
+  service or other configuration item. Three types: informational, warning,
+  exception.
+- **Configuration item (CI):** Any component that needs to be managed in order
+  to deliver an IT service.
+- **Change:** The addition, modification, or removal of anything that could have
+  a direct or indirect effect on services.
+- **Incident:** An unplanned interruption to a service, or a reduction in the
+  quality of a service.
+- **Problem:** A cause, or potential cause, of one or more incidents.
+- **Known error:** A problem that has been analyzed but has not been resolved.
+
+### (c) How this connects to your work
+
+Release vs deployment is your lane. At Cigna, triggering the pipeline in GitHub
+Actions or uDeploy was deployment management. Flipping the LaunchDarkly feature
+flag to make the feature visible to users was release management. A feature
+behind a flag that is off: deployed but not released.
+
+Your CMDB CI identification on intake -- tracing the blast radius of a
+shared-library change across portals -- was service configuration management.
+The financial tracking of those assets (cost, license expiry, depreciation) was
+IT asset management.
+
+### (d) Traps and look-alike pairs
+
+**Release vs deployment:** Deployment moves components to the live environment.
+Release makes them available for use. Feature flag off in production = deployed,
+not released. This is the most-tested pair in this section.
+
+**IT asset vs CI:** An IT asset is "financially valuable." A CI is "needs to be
+managed to deliver a service." A server is both. The question tells you which
+practice by what it asks about: cost/lifecycle = asset management;
+relationships/dependencies = configuration management.
+
+**Relationship management vs supplier management:** Relationship management is
+the human connection (trust, stakeholder needs). Supplier management is the
+commercial agreement (contracts, vendor performance SLAs). Same vendor, two
+different practices.
+
+**Monitoring detects; it does NOT restore.** Detecting a failure is monitoring
+and event management. Restoring service is incident management.
+
+**Information security sets policies; service request management provisions
+access.** If the question asks about granting a user access, that is service
+request management. If it asks about the POLICY governing who should have
+access, that is information security management.
+
+### (e) Self-check: 5 questions
+
+**Q1.** [?] is the practice of making new and changed services and features
+available for use.
+(A) Deployment management  (B) Release management
+(C) Change enablement  (D) Service configuration management
+
+**Answer: B.** Release management. (A) moves components to live environments.
+(C) authorizes changes. (D) maintains CI information.
+
+**Q2.** A feature is pushed to production behind a feature flag that is switched
+off. What has occurred?
+(A) Deployed but not released  (B) Released but not deployed
+(C) Both complete  (D) Neither complete
+
+**Answer: A.** The code is physically in production (deployed) but users cannot
+use it (not released).
+
+**Q3.** Which practice cares about the financial value and lifecycle of
+components?
+(A) Service configuration management  (B) IT asset management
+(C) Monitoring and event management  (D) Supplier management
+
+**Answer: B.** IT asset management tracks cost, ownership, lifecycle. (A) tracks
+relationships and dependencies. (C) detects state changes. (D) manages vendor
+contracts.
+
+**Q4.** Monitoring detects a database failover. Users report no impact. What
+has occurred?
+(A) An incident  (B) An event  (C) A problem  (D) A change
+
+**Answer: B.** A change of state significant to management, but no service
+interruption. (A) requires unplanned interruption or quality reduction. (C) may
+be raised later. (D) is an addition/modification/removal, not an auto-failover.
+
+**Q5.** Which practice protects the information needed by the organization to
+conduct its business?
+(A) Service configuration management  (B) IT asset management
+(C) Information security management  (D) Monitoring and event management
+
+**Answer: C.** Information security management covers CIA, authentication, and
+non-repudiation.
+
+---
+
+## SECTION 3: The Seven Guiding Principles (6 of 40 questions)
+
+### (a) What the exam asks
+
+Scenario-based. The exam describes a team behavior and asks which principle it
+demonstrates. Rarely asks you to recite a definition. Also tests: "which is NOT
+a guiding principle?" and the nature of principles (recommendations, not rules).
+
+### (b) The seven principles -- exact names and key behaviors
+
+The guiding principles are **recommendations** that guide an organization in all
+circumstances, regardless of changes in goals, strategies, type of work, or
+management structure. They should **never** be discarded.
+
+1. **Focus on value.** Everything must link back to value for stakeholders. Know
+   who the consumer is. Understand their experience, not just your metrics.
+
+2. **Start where you are.** Observe and measure the current state directly
+   before proposing anything new. Existing services and processes usually
+   contain reusable value. Do not scrap and rebuild by reflex.
+
+3. **Progress iteratively with feedback.** Break work into smaller, timeboxed
+   sections. Each section delivers something usable. Build feedback loops
+   before, during, and after each iteration.
+
+4. **Collaborate and promote visibility.** Involve the right people. Make work
+   visible. Poor visibility drives poor decisions. An information radiator
+   (Agile task board, dashboard) is the textbook example.
+
+5. **Think and work holistically.** No service or component stands alone.
+   Optimizing one part in isolation commonly degrades the whole system.
+
+6. **Keep it simple and practical.** Minimum steps to achieve the objective.
+   Eliminate anything that adds no value. Design for the majority; handle
+   exceptions as exceptions.
+
+7. **Optimize and automate.** The ORDER matters: optimize first, then automate.
+   The AXELOS workbook describes six steps for applying this principle:
+   (1) agree the context, (2) assess the current state, (3) agree the future
+   state with a focus on simplification, (4) ensure stakeholder engagement and
+   commitment, (5) execute improvements iteratively, (6) continually monitor
+   the impact. Automating an unoptimized process makes the waste run faster.
+
+   Optimization: improving efficiency by removing waste.
+   Automation: using technology with minimal human involvement.
+   These are distinct concepts, not synonyms.
+
+### (c) How this connects to your work
+
+"Start where you are" is what you did every time you pulled the runbook, sat in
+on release calls, and reviewed six months of change records before proposing
+changes.
+
+"Collaborate and promote visibility" is your war room: every stakeholder saw
+deployment status in real time because you screen-shared each pipeline stage.
+
+"Optimize and automate" is your Confluence intake automation -- you did not
+automate the messy process as-is. You first defined what a clean intake looked
+like, then automated THAT.
+
+"Keep it simple and practical" is why you cut the release window end time from
+past midnight to before 9:40 PM. The extra hours produced no value.
+
+### (d) Traps and look-alike pairs
+
+**"Focus on value" is almost never the BEST answer** when a more specific
+principle also fits. The exam uses it as a plausible distractor. If a scenario
+is specifically about assessing current state ("start where you are"), making
+work visible ("collaborate and promote visibility"), or simplifying
+("keep it simple"), pick the specific one.
+
+**"Start where you are" vs "progress iteratively with feedback":**
+"Start where you are" is about ASSESSING the current state. "Progress
+iteratively" is about HOW YOU MOVE FORWARD from it.
+
+**"Think and work holistically" vs "collaborate and promote visibility":**
+Holistic thinking is about system-wide effects (local optimization degrading
+the whole). Collaboration/visibility is about who sees and participates.
+Decision rule: would the problem disappear if someone just SHARED the
+information? Then it is "collaborate and promote visibility." Could the problem
+only be fixed by REDESIGNING how the parts connect? Then it is "think and work
+holistically."
+
+**"Ensure compliance" is NOT a guiding principle.** Neither is "maximize profit."
+If either appears as an option, it is the trap.
+
+**Principles are RECOMMENDATIONS, not mandatory rules.** They apply universally
+and should never be changed. If the exam says "guiding principles should never
+be changed" -- that is TRUE.
+
+### (e) Self-check: 5 questions
+
+**Q1.** You are asked to redesign a process. Before proposing anything, you pull
+the current runbook, observe two live cycles, and review six months of data.
+Which principle?
+(A) Keep it simple  (B) Start where you are
+(C) Focus on value  (D) Optimize and automate
+
+**Answer: B.** Assessing the current state directly before proposing changes.
+
+**Q2.** A team publishes a live dashboard so all groups can see status and
+blockers in real time. Which principle?
+(A) Think and work holistically  (B) Start where you are
+(C) Collaborate and promote visibility  (D) Focus on value
+
+**Answer: C.** Making work visible so the right people can act.
+
+**Q3.** Which of the following is NOT an ITIL guiding principle?
+(A) Focus on value  (B) Start where you are
+(C) Ensure compliance  (D) Optimize and automate
+
+**Answer: C.** "Ensure compliance" is not one of the seven principles.
+
+**Q4.** What is the correct sequence within "optimize and automate"?
+(A) Automate, then optimize what remains
+(B) Understand context, simplify and optimize, then automate
+(C) Automate everything possible, then optimize for cost
+(D) Optimize only; skip automation entirely
+
+**Answer: B.** The AXELOS workbook lists six steps: agree context, assess
+current state, agree future state (simplify), engage stakeholders, execute
+iteratively, monitor impact. The core rule: optimize BEFORE automating.
+
+**Q5.** Which statement about guiding principles is correct?
+(A) They are mandatory rules
+(B) They should be reviewed and updated annually
+(C) They are recommendations that apply regardless of changes in strategy
+(D) They apply only to service management, not other business functions
+
+**Answer: C.** Recommendations, universally applicable, never discarded.
+
+---
+
+## SECTION 4: Key Concepts of Service Management (5 of 40 questions)
+
+### (a) What the exam asks
+
+Definition matching. "How does ITIL 4 define value?" "Which role authorizes
+budget?" "What is the difference between an output and an outcome?" Fill-in-
+the-blank and "which BEST describes" formats. Also tests the
+customer/user/sponsor trio -- Dion hits this [unverified frequency] in multiple
+exams.
+
+### (b) Definitions to memorize
+
+**Value:** The perceived benefits, usefulness, and importance of something.
+Keyword: "perceived." Value is judged by the stakeholder, not declared by the
+provider. Value is co-created.
+
+**Service:** A means of enabling value co-creation by facilitating outcomes
+customers want, without the customer having to manage specific costs and risks.
+
+**Service offering:** A formal description of one or more services, designed to
+address the needs of a target consumer group. Includes goods, access to
+resources, and service actions.
+
+**Output:** A tangible or intangible deliverable of an activity.
+**Outcome:** A result for a stakeholder, enabled by one or more outputs.
+
+**Utility:** The functionality offered by a product or service to meet a
+particular need. Shorthand: fitness for purpose (what it DOES).
+**Warranty:** The assurance that a product or service will meet agreed
+requirements. Shorthand: fitness for use (how WELL it performs -- availability,
+capacity, security, continuity). Both required for value.
+
+**Cost and risk in service relationships:** Services REMOVE some costs and risks
+from the consumer AND IMPOSE others. Both directions are always present.
+
+**Customer:** Defines requirements for a service and takes responsibility for
+the outcomes of service consumption.
+**User:** A person who uses services.
+**Sponsor:** Authorizes budget for service consumption.
+One person can hold all three roles, or they can be separate.
+
+**Service management:** A set of specialized organizational capabilities for
+enabling value for customers in the form of services.
+
+**Organization:** A person or group of people that has its own functions with
+responsibilities, authorities, and relationships to achieve its objectives.
+(Even a single person counts.)
+
+**Risk:** A possible event that could cause harm or loss, or make it more
+difficult to achieve objectives.
+
+**Service provision:** Provider-side activities (managing resources, fulfilling
+actions).
+**Service consumption:** Consumer-side activities (managing resources needed to
+use the service).
+**Service relationship management:** Joint activities by provider and consumer
+to ensure continual value co-creation.
+
+### (c) How this connects to your work
+
+Your scrum team lead was the customer (defined release requirements). The
+developers and testers consuming the release process were users. The director
+who funded tooling and headcount was the sponsor.
+
+Your release that shipped every feature on time but adoption was zero: outputs
+delivered, outcome missed. That is the output/outcome gap in one sentence.
+
+A pipeline that ran perfectly but deployed to the wrong environment: warranty
+(it performed reliably) but no utility (it did the wrong thing).
+
+### (d) Traps and look-alike pairs
+
+**Utility vs warranty reversal:** The single most-reversed pair on the exam.
+Mnemonic: Utility = pUrpose (what it does). Warranty = hoW well (performance).
+
+**Customer vs user vs sponsor:** Do not treat them as interchangeable. When the
+question says "customer," it means the person defining requirements. When it
+says "user," it means the person using the service. When it says "sponsor," it
+means the person authorizing budget.
+
+**Output vs outcome:** Features shipped = outputs. Business result achieved (or
+missed) = outcome. The exam always tests this with a scenario where everything
+was delivered but the business result did not materialize.
+
+**Service management is "organizational capabilities," not a framework, tool,
+or methodology.** If an answer says "a framework for..." it is wrong.
+
+### (e) Self-check: 5 questions
+
+**Q1.** How does ITIL 4 define "value"?
+(A) Total cost of delivering a service
+(B) The perceived benefits, usefulness, and importance of something
+(C) Revenue a service generates
+(D) Measured performance against SLA targets
+
+**Answer: B.** "Perceived" is the keyword.
+
+**Q2.** Which role authorizes budget for service consumption?
+(A) Customer  (B) User  (C) Sponsor  (D) Service desk agent
+
+**Answer: C.** Sponsor authorizes budget.
+
+**Q3.** A release ships every planned feature on time. Adoption is near zero.
+What happened?
+(A) Outputs delivered but desired outcome not achieved
+(B) Warranty was insufficient
+(C) Service was not cost-effective
+(D) Utility was missing
+
+**Answer: A.** Features shipped = outputs. Zero adoption = outcome missed.
+
+**Q4.** Utility is fitness for ____; warranty is fitness for ____.
+(A) use; purpose  (B) purpose; use
+(C) cost; risk  (D) value; performance
+
+**Answer: B.** Utility = purpose (what it does). Warranty = use (how well).
+
+**Q5.** What is "service relationship management"?
+(A) Negotiating SLAs before go-live
+(B) Joint activities by provider and consumer to ensure continual value
+    co-creation
+(C) Managing contracts with suppliers
+(D) A role responsible for satisfaction scores
+
+**Answer: B.** The shared space where both sides cooperate.
+
+---
+
+## SECTION 5: The Service Value Chain (2 of 40 questions)
+
+### (a) What the exam asks
+
+"Name the six activities" or "which activity has this purpose?" Also tested:
+"which is NOT a value chain activity?" (negative). Activities do NOT run in a
+fixed sequence -- they interconnect to form value streams, and each activity
+both receives and provides triggers for other activities.
+
+### (b) The six activities and their purposes
+
+1. **Plan:** Ensure a shared understanding of the vision, current status, and
+   improvement direction for all four dimensions and all products and services.
+
+2. **Improve:** Ensure continual improvement of products, services, and
+   practices across all value chain activities and the four dimensions.
+
+3. **Engage:** Provide a good understanding of stakeholder needs, transparency,
+   and continual engagement and good relationships with all stakeholders.
+
+4. **Design and transition:** Ensure products and services continually meet
+   stakeholder expectations for quality, cost, and time to market.
+
+5. **Obtain/build:** Ensure service components are available when and where
+   they are needed, and meet agreed specifications.
+
+6. **Deliver and support:** Ensure services are delivered and supported
+   according to agreed specifications and stakeholder expectations.
+
+### (c) How this connects to your work
+
+Plan: leadership aligning on the release calendar and setting direction for the
+Jenkins-to-pipeline migration.
+Engage: your intake process where teams submitted release requests.
+Design and transition: onboarding a new portal to the deployment pipeline.
+Obtain/build: DevOps building the GitHub Actions pipeline, or procuring
+LaunchDarkly.
+Deliver and support: the production environment running, the service desk
+fielding post-deploy issues, your war room.
+Improve: analyzing Tableau release health data and cutting the window end time.
+
+### (d) Traps and look-alike pairs
+
+**Plan vs Improve:** Plan sets direction (shared understanding of vision).
+Improve raises the level of what already exists. If the scenario is about
+establishing a shared vision, it is Plan. If about making current practices
+better, it is Improve.
+
+**Engage vs Deliver and support:** Engage is about understanding stakeholder
+needs and maintaining relationships. Deliver and support is about actually
+providing the service and handling issues.
+
+**"Governance" is NOT a value chain activity.** It is an SVS component. This is
+tested in "which is NOT" questions. Also not activities: "practice," "guiding
+principles," "service relationships."
+
+**"Time to market" points to Design and transition.** No other activity
+includes that phrase in its purpose.
+
+**Activities are NOT sequential.** They combine in whatever order the value
+stream requires. If an answer implies a fixed order, it is wrong.
+
+### (e) Self-check: 5 questions
+
+**Q1.** Which is NOT a service value chain activity?
+(A) Engage  (B) Design and transition  (C) Governance  (D) Obtain/build
+
+**Answer: C.** Governance is an SVS component, not a value chain activity.
+
+**Q2.** Which activity ensures a shared understanding of vision, current status,
+and improvement direction?
+(A) Improve  (B) Plan  (C) Engage  (D) Design and transition
+
+**Answer: B.** That is the stated purpose of Plan.
+
+**Q3.** Which statement about value chain activities is correct?
+(A) They must follow a fixed sequence
+(B) Each receives and provides triggers for further actions by other activities
+(C) Each is performed by a single dedicated team
+(D) Once completed, an activity is not repeated until the next release
+
+**Answer: B.** Activities are interconnected and trigger each other.
+
+**Q4.** "Quality, cost, and time to market" are keywords for which activity?
+(A) Plan  (B) Obtain/build  (C) Design and transition  (D) Deliver and support
+
+**Answer: C.** Design and transition.
+
+**Q5.** Which activity's purpose is "ensure continual improvement of products,
+services, and practices"?
+(A) Plan  (B) Improve  (C) Engage  (D) Deliver and support
+
+**Answer: B.** Improve.
+
+---
+
+## SECTION 6: The Four Dimensions of Service Management (2 of 40 questions)
+
+### (a) What the exam asks
+
+"Name the four dimensions" or "which dimension does this scenario describe?"
+Also: PESTLE as external factors affecting all four dimensions.
+
+### (b) The four dimensions
+
+1. **Organizations and people:** Structures, roles, responsibilities, culture,
+   staffing, competencies. Includes whether the culture supports the way of
+   working.
+
+2. **Information and technology:** The information a service creates/manages and
+   the technologies supporting it. Security, compliance, knowledge requirements.
+
+3. **Partners and suppliers:** Relationships with external organizations
+   involved in design, development, deployment, delivery, support, or continual
+   improvement. Contracts, sourcing strategy.
+
+4. **Value streams and processes:** How activities are organized to create value.
+   Value stream = end-to-end path from demand to value. Process = defined set
+   of activities transforming inputs to outputs.
+
+**PESTLE** (external factors affecting all four): Political, Economic, Social,
+Technological, Legal, Environmental.
+
+### (c) How this connects to your work
+
+Outsourcing overnight deployment to a managed service partner: partners and
+suppliers. A reorg that changed the structure but not the culture: organizations
+and people. Your CMDB and the technology stack (GitHub Actions, ServiceNow):
+information and technology. Your swim-lane release workflow: value streams and
+processes.
+
+### (d) Traps
+
+Scenarios touch multiple dimensions. The exam asks which is PRIMARY. If the
+scenario emphasizes an external vendor, it is partners and suppliers -- not
+organizations and people (that is internal structure).
+
+### (e) Self-check: 5 questions
+
+**Q1.** Which are the four dimensions?
+(A) People/culture, processes/tools, technology/data, cost/risk
+(B) Organizations and people, information and technology, partners and
+    suppliers, value streams and processes
+(C) Plan/improve, engage/deliver, design/build, obtain/support
+(D) Utility/warranty, cost/risk, output/outcome, service/product
+
+**Answer: B.**
+
+**Q2.** An organization outsources overnight deployments to a managed service
+partner. Which dimension?
+(A) Organizations and people  (B) Partners and suppliers
+(C) Value streams and processes  (D) Information and technology
+
+**Answer: B.**
+
+**Q3.** What external factors affect all four dimensions?
+(A) CIA triad  (B) PESTLE  (C) The seven guiding principles  (D) SVS components
+
+**Answer: B.** Political, Economic, Social, Technological, Legal, Environmental.
+
+**Q4.** A team has skilled people and good tools but no defined workflow. Which
+dimension is the gap?
+(A) Organizations and people  (B) Information and technology
+(C) Partners and suppliers  (D) Value streams and processes
+
+**Answer: D.** The missing workflow is value streams and processes.
+
+**Q5.** Culture, staffing, and competencies fall under which dimension?
+(A) Organizations and people  (B) Information and technology
+(C) Partners and suppliers  (D) Value streams and processes
+
+**Answer: A.**
+
+---
+
+## SECTION 7: The Service Value System (1 of 40 questions)
+
+### (a) What the exam asks
+
+"What is the purpose of the SVS?" or "which is/is NOT a component?" One mark.
+
+### (b) The five SVS components
+
+1. Guiding principles
+2. Governance
+3. Service value chain
+4. Practices
+5. Continual improvement
+
+**SVS purpose:** To ensure that the organization continually co-creates value
+with all stakeholders through the use and management of products and services.
+
+**Inputs:** Opportunity and demand.
+**Output:** Value.
+
+**Governance loop:** Evaluate, direct, and monitor.
+
+**Continual improvement** appears as BOTH an SVS component AND a practice. This
+dual role is tested.
+
+### (c) How this connects to your work
+
+The SVS is the entire system: your release process, the change governance
+policies, the tools, the teams, the improvement cycles -- all working together
+to convert a feature request into a production deployment that delivers value.
+Governance was the layer above your release process (freeze policies, director
+sign-off rules, SOX controls). You executed; governance set the rules.
+
+### (d) Traps
+
+**"Service lifecycle" is ITIL v3.** The v3 lifecycle (strategy, design,
+transition, operation, CSI) was replaced by the SVS. If those five appear as an
+option, it is the v3 trap.
+
+A value chain ACTIVITY (like "deliver and support") is NOT an SVS component. The
+value chain ITSELF is the component.
+
+### (e) Self-check: 5 questions
+
+**Q1.** Which is NOT a component of the SVS?
+(A) Guiding principles  (B) Service value chain
+(C) Deliver and support  (D) Governance
+
+**Answer: C.** Deliver and support is a value chain activity, not an SVS
+component.
+
+**Q2.** What are the inputs to the SVS?
+(A) Value and feedback  (B) Opportunity and demand
+(C) Services and products  (D) Practices and processes
+
+**Answer: B.**
+
+**Q3.** Which SVS component also appears as a practice?
+(A) Governance  (B) Guiding principles
+(C) Continual improvement  (D) Service value chain
+
+**Answer: C.**
+
+**Q4.** The governance loop consists of:
+(A) Plan, do, check, act
+(B) Evaluate, direct, and monitor
+(C) Identify, protect, detect, respond, recover
+(D) Strategy, design, transition, operation, improvement
+
+**Answer: B.** (D) is the ITIL v3 lifecycle.
+
+**Q5.** What is the output of the SVS?
+(A) Services  (B) Practices  (C) Value  (D) Governance
+
+**Answer: C.**
+
+---
+
+## Practice-to-Value-Chain Mapping Quick Reference
+
+**Important:** Dion practice exams test practice-to-value-chain mapping, but the
+official PeopleCert syllabus (7.1) excludes it. Treat this section as Dion-exam
+preparation, not core syllabus material. Prioritize the syllabus-confirmed
+content in Sections 1-7 above first.
+
+For the SLM and SRM detailed tables, see Section 1. For the other five
+in-detail practices, here is a simplified mapping showing the PRIMARY value
+chain activities each contributes to:
+
+| Practice                 | Primary value chain activities                   |
+|--------------------------|--------------------------------------------------|
+| Continual improvement    | Improve (primary), all others                    |
+| Change enablement        | Design & transition, Obtain/build, Deliver & sup |
+| Incident management      | Deliver & support (primary), Improve             |
+| Problem management       | Deliver & support, Improve                       |
+| Service request mgmt     | Engage, D&T, Obtain/build, Deliver & sup, Improve|
+| Service desk             | Engage (primary), Deliver & support              |
+| Service level management | All six activities (see detailed table above)    |
+
+---
+
+## One-Page Cheat Sheet (memorize before the exam)
+
+**7 Guiding Principles:** Focus on value / Start where you are / Progress
+iteratively with feedback / Collaborate and promote visibility / Think and work
+holistically / Keep it simple and practical / Optimize and automate
+
+**4 Dimensions:** Organizations and people / Information and technology /
+Partners and suppliers / Value streams and processes (+ PESTLE external)
+
+**5 SVS Components:** Guiding principles / Governance / Service value chain /
+Practices / Continual improvement
+
+**6 Value Chain Activities:** Plan / Improve / Engage / Design and transition /
+Obtain/build / Deliver and support
+
+**7-Step Continual Improvement Model:** Vision / Where are we now / Where do we
+want to be / How do we get there / Take action / Did we get there / Keep
+momentum
+
+**3 Change Types:** Standard (pre-authorized) / Normal (assessed, authorized) /
+Emergency (expedited). NOT "routine."
+
+**4 Service Desk Models (Dion-only; not in AXELOS workbook):** Local /
+Centralized / Virtual / Follow-the-sun. NOT "outsourced."
+
+**3 SLA Data Sources:** Customer feedback / Business metrics / Operational
+metrics. NOT competitor benchmarks.
+
+**3 Problem Phases:** Problem identification / Problem control / Error control.
+NOT "problem logging."
+
+**Key Pairs:**
+- Utility = fitness for PURPOSE (what it does)
+- Warranty = fitness for USE (how well it performs)
+- Output = deliverable of an activity
+- Outcome = result for a stakeholder
+- Incident = unplanned interruption (restore fast)
+- Problem = cause of incidents (understand and prevent)
+- Known error = analyzed but not resolved (has workaround)
+- Event = change of state (may not be an incident)
+- Service request = pre-defined, nothing broken
+- Release = available for use
+- Deployment = moved to live environment
+- IT asset = financially valuable component
+- CI = component that needs to be managed
+
+**Roles:** Customer = defines requirements / User = uses services /
+Sponsor = authorizes budget
+
+---
+
+## 7-Day Study Schedule (approximately 4 hours per day)
+
+This schedule is weighted to exam blueprint. The 7 practices section gets
+the most time because it is 42.5% of the exam.
+
+**Day 1 -- Foundations and Framework (4 hrs)**
+- Read Section 4 (Key Concepts) in this guide: 45 min
+- Do the 5 self-check questions, review wrong answers: 15 min
+- Read Section 7 (SVS): 20 min
+- Read Section 6 (Four Dimensions): 20 min
+- Read Section 5 (Value Chain): 30 min
+- Do all self-check questions for SVS, Dimensions, Value Chain: 20 min
+- Read Section 3 (Guiding Principles): 45 min
+- Do the 5 principle self-check questions: 15 min
+- Review the cheat sheet, start memorizing the named lists: 30 min
+
+**Day 2 -- Practices in Detail, Part 1 (4 hrs)**
+- Read the continual improvement section: 30 min
+- Read the change enablement section: 30 min
+- Read the incident management section: 30 min
+- Read the problem management section: 30 min
+- Work through all Section 1 self-check questions: 20 min
+- Write-and-sort exercise from memory: write 10 short scenarios from scratch,
+  then sort each into the correct bucket (incident / problem / known error /
+  event / service request). Check your answers against the definitions in this
+  guide: 60 min
+- Review the continual improvement model 7 steps -- write them from memory
+  three times: 20 min
+
+**Day 3 -- Practices in Detail, Part 2 (4 hrs)**
+- Read the service request management section: 30 min
+- Read the service desk section: 30 min
+- Read the service level management section: 30 min
+- Read Section 2 (15 Practices purpose + key terms): 30 min
+- Review the SLM and SRM value-chain tables (Dion-only material; skim and
+  recognize patterns rather than deep memorization): 20 min
+- Do Section 2 self-check questions: 20 min
+- Review wrong answers from days 1-3: 30 min
+- Re-read any section where you missed a self-check question: 30 min
+
+**Day 4 -- Targeted Review and Practice (4 hrs)**
+- Review the full cheat sheet -- write it from memory: 30 min
+- Run all 35 self-check questions in this guide as a timed set (35 min): 35 min
+- Review every wrong answer: 25 min
+- Re-read the Day 1-3 self-check blocks and the cheat sheet, focusing on any
+  items you still hesitate on: 90 min
+- Identify your 3 weakest topics and re-read those sections: 30 min
+- Write the 7 continual improvement steps and 7 guiding principles from memory
+  one more time: 10 min
+
+**Day 5 -- Dion Exam 1 as Timed Baseline (4 hrs)**
+- Write the cheat sheet from memory one more time: 15 min
+- Take Dion Practice Exam 1 on Udemy, timed (40 questions, 60 min): 60 min
+- Review EVERY question, right and wrong, using Udemy's review screen: 90 min
+- For each wrong answer, find the topic in this guide and re-read: 30 min
+- Log your score and your weakest 3 modules: 15 min
+
+**Day 6 -- Weak-Area Drilling and Dion Exam 2 (4 hrs)**
+- Targeted study on your 3 weakest modules from exam 1: 60 min
+- Take Dion Practice Exam 2 on Udemy, timed: 60 min
+- Full review of exam 2: 60 min
+- Compare scores: exam 1 vs exam 2. Note which topics improved and which
+  are still weak: 20 min
+- Targeted re-read on anything still below 65%: 40 min
+
+**Day 7 -- Final Review and Go/No-Go (4 hrs)**
+- Take Dion Practice Exam 3 on Udemy, timed: 60 min
+- Full review: 60 min
+- Final cheat-sheet write-from-memory: 20 min
+- Apply the 75% rule (see below): 10 min
+- If go: light review of weakest areas, then rest before exam day: 50 min
+- If no-go: continue with exams 4-6 and re-assess after each: remaining time
+
+**How to use the Udemy exam review screen:**
+After each Dion exam, Udemy shows you every question with the correct answer
+and rationale. For EVERY question -- including ones you got right -- read the
+rationale. The rationale often contains testable details beyond the specific
+question. When you find a topic you are shaky on, search this guide for that
+topic and re-read the section.
+
+Group your wrong answers by module. If 3 of your 5 misses are in the 7
+Practices section, that is where your study time goes next.
+
+---
+
+## The 75% Rule: Go/No-Go for Booking
+
+**This is our heuristic, not an official PeopleCert figure.** If you score 75%
+or higher on two consecutive Dion exams, book the real exam.
+
+The pass mark is 65% (26/40). The 75% threshold gives you a 10-point cushion
+for exam-day nerves, unfamiliar wording, and the fact that PeopleCert's
+official questions are written slightly differently from Dion's. A consistent
+75% on Dion means you are solidly above pass threshold.
+
+If you are scoring 65-74%, you are in the danger zone -- you might pass, but
+one bad question cluster could sink you. Keep drilling your weak areas and
+take another practice exam before booking.
+
+If you are below 65%, you are not ready. That is fine -- it means the study
+plan needs more days, not that you cannot do it. Focus on the modules where
+you are losing the most points.
+
+**Remember:** The Take2 re-sit can ONLY be purchased BEFORE your first attempt.
+PeopleCert Plus ($133/yr) includes Take2. After a fail without Take2, a new
+voucher is required. PeopleCert's store listed the exam bundle (voucher,
+eBook, Learning Resource Kit) at US$690.00 incl. VAT on 2026-10-05; re-check
+the price before buying.
+
+---
+
+*End of study guide. Good hunting.*
